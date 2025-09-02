@@ -1,0 +1,21 @@
+img{
+    border: 30px solid pink;
+    border-width: 8px 8px 8px 8px 8px;
+    margin: 20px;
+    margin-top: 125px;
+    border-radius: 25px;
+}
+
+.text{
+    font: 5em 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;;
+    color: white;
+    font-weight: 250;
+}
+
+.par{
+    color:white
+}
+*{
+    background-color: black;
+    text-align: center;
+}
